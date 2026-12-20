@@ -1,10 +1,10 @@
 === SayFix AI Chat ===
-Contributors: sayfix
+Contributors: sayfixai
 Tags: live chat, ai chatbot, customer support, chat widget, chatbot
 Requires at least: 5.8
 Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -74,10 +74,18 @@ Conversations are stored by SayFix. See the privacy policy at https://sayfix.ai/
 
 == Changelog ==
 
+= 1.0.1 =
+* Translations load from translate.wordpress.org: the text domain now matches the plugin slug.
+* The chat script URL carries the plugin version, so browsers pick up a new release.
+* The brand color field fits a full hex value.
+
 = 1.0.0 =
 * First release for the WordPress.org plugin directory: chat widget and its appearance settings.
 
 == Upgrade Notice ==
+
+= 1.0.1 =
+Translations and the brand color field are fixed. Your settings are kept.
 
 = 1.0.0 =
 First release.
